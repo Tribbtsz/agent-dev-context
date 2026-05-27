@@ -19,7 +19,7 @@ Goals:
 Create:
 
 ```txt
-agents.md
+AGENTS.md
 ```
 
 This file is the ONLY real AI entrypoint.
@@ -27,7 +27,7 @@ This file is the ONLY real AI entrypoint.
 All existing platform-specific AI files should only contain:
 
 ```md
-Read agents.md
+Read AGENTS.md
 ```
 
 Examples may include:
@@ -48,9 +48,9 @@ Do NOT create unnecessary vendor-specific directories.
 
 ---
 
-# agents.md Rules
+# AGENTS.md Rules
 
-`agents.md` must remain lightweight.
+`AGENTS.md` must remain lightweight.
 
 Its responsibilities are ONLY to:
 
@@ -216,7 +216,7 @@ unless they are truly generic and shared across the entire repository.
 At the top of `README.md` add:
 
 ```md
-> To AI agents: Read agents.md first.
+> To AI agents: Read AGENTS.md first.
 ```
 
 README should remain focused on humans:
@@ -284,7 +284,7 @@ One giant permanent prompt
 
 ```txt
 /
-├── agents.md
+├── AGENTS.md
 ├── README.md
 ├── .agents/
 │   ├── project-structure.md
@@ -315,7 +315,7 @@ One giant permanent prompt
 ## Example: `.cursor/rules/rule.md`
 
 ```md
-Read agents.md
+Read AGENTS.md
 ```
 
 Purpose:
@@ -326,7 +326,7 @@ Purpose:
 
 ---
 
-## Example: `agents.md`
+## Example: `AGENTS.md`
 
 ```md
 # AI Context Index
