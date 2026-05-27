@@ -45,7 +45,7 @@ The solution is:
 All AI tools should point to the same file:
 
 ```txt
-agents.md
+AGENTS.md
 ```
 
 Examples:
@@ -63,7 +63,7 @@ Examples:
 Content:
 
 ```md
-Read agents.md
+Read AGENTS.md
 ```
 
 Platform-specific files should stay extremely small.
@@ -72,9 +72,9 @@ They are only adapters.
 
 ---
 
-# 2. agents.md Must Stay Thin
+# 2. AGENTS.md Must Stay Thin
 
-`agents.md` is NOT a giant permanent prompt.
+`AGENTS.md` is NOT a giant permanent prompt.
 
 It should only act as:
 
@@ -238,7 +238,7 @@ directories because:
 
 ---
 
-# 6. agents.md Example
+# 6. AGENTS.md Example
 
 ```md
 # AI Context Index
@@ -284,7 +284,7 @@ AI tools may sometimes read `README.md`.
 At the top of README:
 
 ```md
-> To AI agents: Read agents.md first.
+> To AI agents: Read AGENTS.md first.
 ```
 
 README should remain focused on ( for real people ):
@@ -315,7 +315,7 @@ One giant permanent prompt
 Structure:
 
 ```txt
-agents.md        -> Context router/index
+AGENTS.md        -> Context router/index
 .agents/         -> Modular AI knowledge system
 .agents/<same-name folders> -> Topic-related executable assets
 README.md        -> Human project documentation
